@@ -1,0 +1,89 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\konpf\Desktop\KN Marines\szkolenie PCB\przyk³ad_NE555\PCB.PcbDoc
+Date     : 29.03.2026
+Time     : 16:49:15
+
+Processing Rule : Clearance Constraint (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.254mm) (Max=2.5mm) (Preferred=0.254mm) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)
+   Violation between Hole Size Constraint: (3.5mm > 2.54mm) Pad P1-MH1(111.76mm,83.098mm) on Multi-Layer Actual Slot Hole Width = 3.5mm
+   Violation between Hole Size Constraint: (3.5mm > 2.54mm) Pad P1-MH2(102.108mm,83.098mm) on Multi-Layer Actual Slot Hole Width = 3.5mm
+Rule Violations :2
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0.254mm) (IsPad),(All)
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad Q1-1(127.123mm,67.364mm) on Top Layer And Track (128.498mm,61.714mm)(128.498mm,68.414mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad Q1-2(127.123mm,65.064mm) on Top Layer And Track (128.498mm,61.714mm)(128.498mm,68.414mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad Q1-3(127.123mm,62.764mm) on Top Layer And Track (128.498mm,61.714mm)(128.498mm,68.414mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.2mm < 0.254mm) Between Pad Q1-4(132.973mm,65.064mm) on Top Layer And Track (131.598mm,61.714mm)(131.598mm,68.414mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.2mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R1-1(136.144mm,89.128mm) on Top Layer And Track (135.244mm,86.528mm)(135.244mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.137mm < 0.254mm) Between Pad R1-1(136.144mm,89.128mm) on Top Layer And Track (135.244mm,89.828mm)(137.044mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R1-1(136.144mm,89.128mm) on Top Layer And Track (137.044mm,86.528mm)(137.044mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R1-2(136.144mm,87.228mm) on Top Layer And Track (135.244mm,86.528mm)(135.244mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R1-2(136.144mm,87.228mm) on Top Layer And Track (135.244mm,86.528mm)(137.044mm,86.528mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R1-2(136.144mm,87.228mm) on Top Layer And Track (137.044mm,86.528mm)(137.044mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R2-1(132.842mm,89.128mm) on Top Layer And Track (131.942mm,86.528mm)(131.942mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.137mm < 0.254mm) Between Pad R2-1(132.842mm,89.128mm) on Top Layer And Track (131.942mm,89.828mm)(133.742mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R2-1(132.842mm,89.128mm) on Top Layer And Track (133.742mm,86.528mm)(133.742mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R2-2(132.842mm,87.228mm) on Top Layer And Track (131.942mm,86.528mm)(131.942mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R2-2(132.842mm,87.228mm) on Top Layer And Track (131.942mm,86.528mm)(133.742mm,86.528mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R2-2(132.842mm,87.228mm) on Top Layer And Track (133.742mm,86.528mm)(133.742mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R3-1(129.54mm,89.128mm) on Top Layer And Track (128.64mm,86.528mm)(128.64mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.137mm < 0.254mm) Between Pad R3-1(129.54mm,89.128mm) on Top Layer And Track (128.64mm,89.828mm)(130.44mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R3-1(129.54mm,89.128mm) on Top Layer And Track (130.44mm,86.528mm)(130.44mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R3-2(129.54mm,87.228mm) on Top Layer And Track (128.64mm,86.528mm)(128.64mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R3-2(129.54mm,87.228mm) on Top Layer And Track (128.64mm,86.528mm)(130.44mm,86.528mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R3-2(129.54mm,87.228mm) on Top Layer And Track (130.44mm,86.528mm)(130.44mm,89.828mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R4-1(126.238mm,89.194mm) on Top Layer And Track (125.338mm,86.594mm)(125.338mm,89.894mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.137mm < 0.254mm) Between Pad R4-1(126.238mm,89.194mm) on Top Layer And Track (125.338mm,89.894mm)(127.138mm,89.894mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R4-1(126.238mm,89.194mm) on Top Layer And Track (127.138mm,86.594mm)(127.138mm,89.894mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R4-2(126.238mm,87.294mm) on Top Layer And Track (125.338mm,86.594mm)(125.338mm,89.894mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R4-2(126.238mm,87.294mm) on Top Layer And Track (125.338mm,86.594mm)(127.138mm,86.594mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+   Violation between Silk To Solder Mask Clearance Constraint: (0.138mm < 0.254mm) Between Pad R4-2(126.238mm,87.294mm) on Top Layer And Track (127.138mm,86.594mm)(127.138mm,89.894mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.138mm]
+Rule Violations :28
+
+Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "12V" (107.49mm,96.901mm) on Top Overlay And Track (107.242mm,93.726mm)(107.242mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "12V" (107.49mm,96.901mm) on Top Overlay And Track (107.242mm,99.441mm)(110.417mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "12V" (107.49mm,96.901mm) on Top Overlay And Track (110.363mm,99.441mm)(113.538mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "12V" (107.49mm,96.901mm) on Top Overlay And Track (113.538mm,93.726mm)(113.538mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "GND" (99.87mm,96.901mm) on Top Overlay And Track (102.743mm,99.441mm)(105.918mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "GND" (99.87mm,96.901mm) on Top Overlay And Track (105.918mm,93.726mm)(105.918mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "GND" (99.87mm,96.901mm) on Top Overlay And Track (99.622mm,93.726mm)(99.622mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "GND" (99.87mm,96.901mm) on Top Overlay And Track (99.622mm,99.441mm)(102.797mm,99.441mm) on Top Overlay Silk Text to Silk Clearance [0mm]
+Rule Violations :8
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=50mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 38
+Waived Violations : 0
+Time Elapsed        : 00:00:00
